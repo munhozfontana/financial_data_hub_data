@@ -2969,7 +2969,7 @@
       "name": "CAPITÂNIA OFFICE FII - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
       "currentPrice": 0.0,
       "lastQuoteDate": "2023-12-21T00:00:00.000",
-      "segment": "Outros",
+      "segment": "Multicategoria",
       "managementType": "Ativa",
       "mandate": "",
       "marketCap": 290462000.0,
@@ -3089,7 +3089,7 @@
       "name": "CAPITÂNIA OFFICE FII - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
       "currentPrice": 0.0,
       "lastQuoteDate": "2026-12-23T00:00:00.000",
-      "segment": "Outros",
+      "segment": "Multicategoria",
       "managementType": "Ativa",
       "mandate": "",
       "marketCap": 669693000.0,
@@ -14120,7 +14120,7 @@
       "name": "TELLUS PROPERTIES - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
       "currentPrice": 0.0,
       "lastQuoteDate": "2020-05-05T00:00:00.000",
-      "segment": "Multicategoria",
+      "segment": "Outros",
       "managementType": "Ativa",
       "mandate": "",
       "marketCap": 371533000.0,
@@ -15043,7 +15043,7 @@
       "name": "TELLUS PROPERTIES - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
       "currentPrice": 0.0,
       "lastQuoteDate": "2026-12-23T00:00:00.000",
-      "segment": "Multicategoria",
+      "segment": "Outros",
       "managementType": "Ativa",
       "mandate": "",
       "marketCap": 344088000.0,
@@ -17403,7 +17403,7 @@
       "rentPerSquareMeter": 0.0
     }
   ],
-  "lastUpdated": "2026-12-25T10:10:18.859851Z",
+  "lastUpdated": "2026-12-26T09:39:26.855086Z",
   "totalAssets": 582,
   "provider": "Fundamentus"
 }
