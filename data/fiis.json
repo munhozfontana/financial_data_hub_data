@@ -450,35 +450,6 @@
       "rentPerSquareMeter": 0.0
     },
     {
-      "ticker": "ALZM11",
-      "logos": [],
-      "name": "ALIANZA MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-      "currentPrice": 0.0,
-      "lastQuoteDate": "2024-12-20T00:00:00.000",
-      "segment": "Títulos e Val. Mob.",
-      "managementType": "Ativa",
-      "mandate": "Títulos e Valores Mobiliários",
-      "marketCap": 97155500.0,
-      "shareCount": 15180540,
-      "pvp": 0.86,
-      "dividendYield": 0.0,
-      "ffoYield": 11.76,
-      "vpPerShare": 7.46,
-      "ffoPerShare": 0.75,
-      "dividendPerShare": 0.0,
-      "revenue": 0.0,
-      "assetSales": 0.0,
-      "ffo": 0.0,
-      "distributedIncome": 0.0,
-      "assets": 0.0,
-      "equity": 0.0,
-      "propertyCount": 0,
-      "averageVacancy": 0.0,
-      "capRate": 0.0,
-      "pricePerSquareMeter": 0.0,
-      "rentPerSquareMeter": 0.0
-    },
-    {
       "ticker": "ALZR11",
       "logos": [
         "data/logos/ALZR11.svg"
@@ -17403,7 +17374,7 @@
       "rentPerSquareMeter": 0.0
     }
   ],
-  "lastUpdated": "2026-12-27T10:01:56.123052Z",
-  "totalAssets": 582,
+  "lastUpdated": "2026-12-28T11:08:17.241612Z",
+  "totalAssets": 581,
   "provider": "Fundamentus"
 }
